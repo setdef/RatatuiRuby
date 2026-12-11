@@ -1,5 +1,5 @@
 <!--
-  SPDX-FileCopyrightText: 2026 Kerrick Long <me@kerricklong.com>
+  SPDX-FileCopyrightText: 2026 setdef <kerrick@setdef.com>
   SPDX-License-Identifier: CC-BY-SA-4.0
 -->
 
@@ -18,8 +18,8 @@ If you aren't sure that a problem is a vulnerability, report it privately anyway
 
 - The RatatuiRuby version, from `bundle info ratatui_ruby`.
 - Your system: its operating system and processor, and the output of `ruby -v`.
-- How to reproduce the problem: the code you ran and what happened.
+- How to reproduce the problem: the code you ran, and what happened.
 
 ## Which versions get fixes
 
-[The README's Compatibility section](README.md#compatibility) lists the systems and Ruby versions RatatuiRuby supports. It makes no promise that an earlier release gets a fix. A fix ships in a new release, so install [the latest release](https://rubygems.org/gems/ratatui_ruby).
+[The README's Compatibility section](README.md#compatibility) lists the systems and Ruby versions RatatuiRuby supports. It makes no promise that an earlier release gets a fix. A fix ships in a new release, so install [the latest release](https://github.com/setdef/RatatuiRuby/releases/latest).
